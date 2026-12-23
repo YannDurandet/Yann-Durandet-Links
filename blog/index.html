@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog – Yann Durandet</title>
+<meta name="description" content="Things I can’t stop thinking about, written down." data-fr="Les idées qui me trottent dans la tête, mises par écrit.">
+<meta name="theme-color" content="#eee8df">
+<link rel="canonical" href="https://yanndurandet.me/blog/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yanndurandet.me/blog/">
+<meta property="og:site_name" content="Yann Durandet">
+<meta property="og:title" content="Blog – Yann Durandet">
+<meta property="og:description" content="Things I can’t stop thinking about, written down.">
+<meta property="og:image" content="https://yanndurandet.me/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yann Durandet – French Swiss-knife Designer">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/assets/fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/blog.css">
+</head>
+
+<body>
+<div class="wrap list">
+  <nav aria-label="Site">
+    <a class="home" href="/">Yann Durandet</a>
+  </nav>
+
+  <main>
+    <header>
+      <h1>Blog</h1>
+      <p data-fr="Les idées qui me trottent dans la tête, mises par écrit.">Things I can’t stop thinking about, written down.</p>
+    </header>
+
+    <a class="card" href="/blog/on-ai-space-energy/">
+      <img src="/assets/thumb-on-ai-space-energy.webp" width="712" height="96" alt="" fetchpriority="high" decoding="async">
+      <h2 lang="en">On AI, Space &amp; Energy</h2>
+      <p data-fr="Pourquoi je choisis de rester optimiste (en&nbsp;anglais)">Why I choose to remain optimistic</p>
+    </a>
+  </main>
+
+  <footer>
+    <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+  </footer>
+</div>
+
+<script>
+/* Same French swap as the homepage: runs before first paint, so there is no flash of English. */
+if(/^fr/i.test(navigator.language)){
+  document.documentElement.lang="fr";
+  document.querySelectorAll("[data-fr]").forEach(function(e){
+    if(e.localName==="meta")e.content=e.dataset.fr;else e.innerHTML=e.dataset.fr;
+  });
+}
+</script>
+</body>
+</html>
