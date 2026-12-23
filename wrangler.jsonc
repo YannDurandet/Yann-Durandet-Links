@@ -4,5 +4,6 @@
   "observability": { "enabled": true },
   "assets": {
     "directory": "."
-  }
+  },
+  "previews": {}
 }
