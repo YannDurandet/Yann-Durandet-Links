@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Keep the workers.dev copies (production and previews) out of search results
+https://:version.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
+
+# Rename a font file when its contents change
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.webp
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/assets/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
