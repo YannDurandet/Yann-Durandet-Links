@@ -1,0 +1,6 @@
+# Permanent versions of the trailing-slash redirects, which are temporary (307) by default
+/index.html / 301
+/blog /blog/ 301
+/blog/on-ai-space-energy /blog/on-ai-space-energy/ 301
+/fr /fr/ 301
+/fr/blog /fr/blog/ 301

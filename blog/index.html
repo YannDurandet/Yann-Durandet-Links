@@ -3,12 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog – Yann Durandet</title>
-<meta name="description" content="Things I can’t stop thinking about, written down." data-fr="Les idées qui me trottent dans la tête, mises par écrit.">
+<title>Yann Durandet’s Blog – AI, Space &amp; Energy</title>
+<meta name="description" content="Things I can’t stop thinking about, written down. A blog by French designer Yann Durandet, starting with AI, space exploration and nuclear energy.">
+<meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#eee8df">
 <link rel="canonical" href="https://yanndurandet.me/blog/">
+<link rel="alternate" hreflang="en" href="https://yanndurandet.me/blog/">
+<link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/blog/">
+<link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/blog/">
+<link rel="alternate" type="application/rss+xml" title="Yann Durandet – Blog" href="/feed.xml">
 
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:url" content="https://yanndurandet.me/blog/">
 <meta property="og:site_name" content="Yann Durandet">
 <meta property="og:title" content="Blog – Yann Durandet">
@@ -28,6 +35,12 @@
 <link rel="preload" href="/assets/fonts/plex-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/blog.css">
+
+<script>
+/* French browsers go to the French page, unless the visitor picked English with the link in the footer. */
+try{if(/^fr/i.test(navigator.language)&&localStorage.lang!=="en")location.replace("/fr/blog/"+location.search+location.hash)}catch(e){}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Blog","@id":"https://yanndurandet.me/blog/#blog","url":"https://yanndurandet.me/blog/","name":"Yann Durandet’s Blog","description":"Things I can’t stop thinking about, written down. A blog by French designer Yann Durandet, starting with AI, space exploration and nuclear energy.","inLanguage":"en","isPartOf":{"@id":"https://yanndurandet.me/#website"},"author":{"@type":"Person","@id":"https://yanndurandet.me/#person","name":"Yann Durandet","url":"https://yanndurandet.me/"},"publisher":{"@id":"https://yanndurandet.me/#person"},"blogPost":[{"@type":"BlogPosting","@id":"https://yanndurandet.me/blog/on-ai-space-energy/#article","url":"https://yanndurandet.me/blog/on-ai-space-energy/","headline":"On AI, Space & Energy","datePublished":"2026-12-23T17:37:31+13:00","inLanguage":"en","image":"https://yanndurandet.me/assets/og-on-ai-space-energy.png","author":{"@id":"https://yanndurandet.me/#person"}}]},{"@type":"WebSite","@id":"https://yanndurandet.me/#website","url":"https://yanndurandet.me/","name":"Yann Durandet","alternateName":"yanndurandet.me","inLanguage":["en","fr"],"publisher":{"@id":"https://yanndurandet.me/#person"}},{"@type":"BreadcrumbList","@id":"https://yanndurandet.me/blog/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Yann Durandet","item":"https://yanndurandet.me/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://yanndurandet.me/blog/"}]}]}</script>
 </head>
 
 <body>
@@ -39,31 +52,22 @@
   <main>
     <header>
       <h1>Blog</h1>
-      <p data-fr="Les idées qui me trottent dans la tête, mises par écrit.">Things I can’t stop thinking about, written down.</p>
+      <p>Things I can’t stop thinking about, written down.</p>
     </header>
 
     <a class="card" href="/blog/on-ai-space-energy/">
       <img src="/assets/thumb-on-ai-space-energy.webp" width="712" height="96" alt="" fetchpriority="high" decoding="async">
       <h2 lang="en">On AI, Space &amp; Energy</h2>
-      <p data-fr="Pourquoi je choisis de rester optimiste (en&nbsp;anglais)">Why I choose to remain optimistic</p>
+      <p>Why I choose to remain optimistic</p>
     </a>
 
-    <p class="projects"><a href="/" data-fr="Voir mes projets">See my projects</a></p>
+    <p class="projects"><a href="/">See my projects</a></p>
   </main>
 
   <footer>
+    <p><a href="/fr/blog/" hreflang="fr" lang="fr" onclick="localStorage.removeItem('lang')">Français</a></p>
     <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
   </footer>
 </div>
-
-<script>
-/* Same French swap as the homepage: runs before first paint, so there is no flash of English. */
-if(/^fr/i.test(navigator.language)){
-  document.documentElement.lang="fr";
-  document.querySelectorAll("[data-fr]").forEach(function(e){
-    if(e.localName==="meta")e.content=e.dataset.fr;else e.innerHTML=e.dataset.fr;
-  });
-}
-</script>
 </body>
 </html>
