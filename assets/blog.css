@@ -52,3 +52,20 @@ article time{font-size:1rem}
 .credit a{display:inline-block;padding-block:6px}
 
 footer{padding-block-start:24px;border-block-start:1px solid var(--line)}
+
+/* Article list at /blog/. Column and cards match the homepage. */
+.list{max-width:356px;font-size:1rem;line-height:1.3}
+.list header{display:flex;flex-direction:column;gap:6px;margin-block-start:40px;padding-block-end:16px;border-block-end:1px solid var(--line)}
+.list footer{padding-block-start:16px;border:0;font-size:.75rem;text-align:center}
+.list footer a{display:inline-block;padding-block:6px;text-decoration:none}
+
+.card{display:block;padding-block:24px 16px;border-block-end:1px solid var(--line);background:rgb(202 188 176/0);text-decoration:none;transition:background-color .3s}
+.card img{display:block;width:100%;height:auto;margin-block-end:8px;background:var(--line)}
+.card h2{margin:0}
+.card h2,.card p{padding-inline:4px}
+@media (hover:hover){
+  .card:hover{background-color:rgb(202 188 176/.33)}
+}
+@media (prefers-reduced-motion:reduce){
+  .card{transition:none}
+}
