@@ -48,4 +48,7 @@ article header{display:flex;flex-direction:column;gap:8px;padding-block-end:16px
 article header img{display:block;width:100%;height:96px;margin-block-end:16px;object-fit:cover;image-rendering:pixelated;background:var(--line)}
 article time{font-size:1rem}
 
+.credit{margin-block-start:16px;font-size:.75rem}
+.credit a{display:inline-block;padding-block:6px}
+
 footer{padding-block-start:24px;border-block-start:1px solid var(--line)}
