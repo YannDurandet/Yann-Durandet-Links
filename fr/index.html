@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yann Durandet – Designer web &amp; identité de marque</title>
+<meta name="description" content="Designer français, je fais plein de choses&nbsp;: sites web, identités de marque, mods Minecraft, SEO… Voici le meilleur de mes projets, et mon blog.">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#eee8df">
+<link rel="canonical" href="https://yanndurandet.me/fr/">
+<link rel="alternate" hreflang="en" href="https://yanndurandet.me/">
+<link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/">
+<link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/">
+<link rel="alternate" type="application/rss+xml" title="Yann Durandet – Blog" href="/feed.xml">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://yanndurandet.me/fr/">
+<meta property="og:site_name" content="Yann Durandet">
+<meta property="og:title" content="Yann Durandet – Designer couteau-suisse">
+<meta property="og:description" content="Je fais plein de choses&nbsp;: sites web, identités de marque, mods Minecraft, SEO… Voici le meilleur de mes projets.">
+<!-- 1.91:1 first (Facebook, LinkedIn, X, iMessage crop to it); square is the fallback (WhatsApp) -->
+<meta property="og:image" content="https://yanndurandet.me/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yann Durandet – French Swiss-knife Designer">
+<meta property="og:image" content="https://yanndurandet.me/assets/og-square.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Yann Durandet – French Swiss-knife Designer">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/assets/fonts/plex-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-300.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+@font-face{font-family:"IBM Plex Serif";font-weight:300;font-display:swap;src:url(/assets/fonts/plex-300.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Serif";font-weight:500;font-display:swap;src:url(/assets/fonts/plex-500.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Serif";font-weight:600;font-display:swap;src:url(/assets/fonts/plex-600.woff2) format("woff2")}
+
+:root{
+  --page:#eee8df;
+  --text:#2c365a;
+  --line:#cabcb0;
+  --gutter:min(9.55vw,42px);
+  color-scheme:light;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+body{
+  margin:0;
+  min-height:100svh;
+  padding:64px var(--gutter);
+  background:var(--page);
+  color:var(--text);
+  font:300 1rem/1.3 "IBM Plex Serif",Georgia,serif;
+  font-size-adjust:from-font; /* after the shorthand, which resets it; keeps the Georgia fallback the same visual size */
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+
+h1,h2,h3,p{margin:0}
+h1{font-size:2rem;font-weight:600;text-wrap:balance}
+h2,h3{font-size:1.5rem;font-weight:500;text-wrap:balance}
+p{text-wrap:pretty}
+
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
+
+.wrap{
+  display:flex;
+  flex-direction:column;
+  gap:32px;
+  width:100%;
+  max-width:356px;
+  margin-inline:auto;
+}
+
+header{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+
+nav{display:flex;flex-wrap:wrap;justify-content:center;column-gap:32px}
+/* Padding + equal negative margin: 24px+ tap target (the "X" is only ~11px wide) without moving the text */
+nav a{padding:12px 8px;margin-inline:-8px}
+
+section{display:flex;flex-direction:column}
+section+section{margin-block-start:48px}
+
+.intro{display:flex;flex-direction:column;gap:6px}
+.intro,.card{padding-block-end:16px}
+.intro{border-block-end:1px solid var(--line)}
+
+.card{display:block;padding-block-start:24px;border-block-end:1px solid var(--line);background:rgb(202 188 176/0);transition:background-color .3s}
+.card img{display:block;width:100%;height:auto;margin-block-end:8px;background:var(--line)}
+.card h3,.card p{padding-inline:4px}
+
+footer{font-size:.75rem;text-align:center}
+footer a{display:inline-block;padding-block:6px}
+
+@media (hover:hover){
+  .card:hover{background-color:rgb(202 188 176/.33)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .card{transition:none}
+}
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://yanndurandet.me/#website","url":"https://yanndurandet.me/","name":"Yann Durandet","alternateName":"yanndurandet.me","inLanguage":["en","fr"],"publisher":{"@id":"https://yanndurandet.me/#person"}},{"@type":"ProfilePage","@id":"https://yanndurandet.me/fr/#webpage","url":"https://yanndurandet.me/fr/","name":"Yann Durandet – Designer web & identité de marque","description":"Designer français, je fais plein de choses : sites web, identités de marque, mods Minecraft, SEO… Voici le meilleur de mes projets, et mon blog.","inLanguage":"fr","isPartOf":{"@id":"https://yanndurandet.me/#website"},"mainEntity":{"@id":"https://yanndurandet.me/#person"},"primaryImageOfPage":"https://yanndurandet.me/assets/og.png"},{"@type":"Person","@id":"https://yanndurandet.me/#person","name":"Yann Durandet","url":"https://yanndurandet.me/","jobTitle":"Designer","image":"https://yanndurandet.me/assets/og-square.png","nationality":{"@type":"Country","name":"France"},"homeLocation":{"@type":"Country","name":"New Zealand"},"knowsLanguage":["en","fr"],"knowsAbout":["Web design","Brand design","Logo design","SEO","Minecraft mods"],"worksFor":{"@type":"Organization","name":"Durandet Studio","url":"https://durandet.studio/"},"sameAs":["https://durandet.studio","https://x.com/YannDurandet","https://instagram.com/yann.drndt","https://github.com/YannDurandet"]}]}</script>
+</head>
+
+<body>
+<div class="wrap">
+  <header>
+    <h1>Yann Durandet</h1>
+    <nav aria-label="Réseaux sociaux et contact">
+      <a href="https://x.com/YannDurandet">X</a>
+      <a href="https://instagram.com/yann.drndt">Instagram</a>
+      <a href="https://github.com/YannDurandet">GitHub</a>
+      <a href="mailto:durandet.yann+me@gmail.com">e-mail</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="intro">
+        <h2>Designer couteau-suisse</h2>
+        <p>Je fais plein de choses&nbsp;: sites web, identités de marque, mods Minecraft, SEO… Voici le meilleur de mes projets&nbsp;:</p>
+      </div>
+
+      <a class="card" href="https://durandet.studio">
+        <img src="/assets/thumb-durandet-studio.webp" width="712" height="96" alt="" fetchpriority="high" decoding="async">
+        <h3>Durandet Studio</h3>
+        <p>Contactez-moi pour tout projet d’image de marque, logo ou site web…</p>
+      </a>
+
+      <a class="card" href="https://dord.racing">
+        <img src="/assets/thumb-dord.webp" width="712" height="96" alt="" decoding="async">
+        <h3>Department of Racing Drivers</h3>
+        <p>Calendrier complet (+&nbsp;de&nbsp;25 championnats)<br>&amp; guides mondiaux (+&nbsp;de&nbsp;130 circuits)</p>
+      </a>
+
+      <!-- Pinpire: hidden for now. To bring it back, delete this line and the closing marker below.
+      <a class="card" href="https://pinpire.com">
+        <img src="/assets/thumb-pinpire.webp" width="712" height="96" alt="" loading="lazy" decoding="async">
+        <h3>Pinpire</h3>
+        <p>Jeu de géographie&nbsp;: retrouvez le pays, de 5000&nbsp;av.&nbsp;J.-C. jusqu’à nos jours</p>
+      </a>
+      -->
+    </section>
+
+    <section>
+      <div class="intro">
+        <h2>Blog</h2>
+        <p>Les idées qui me trottent dans la tête, mises par écrit.</p>
+      </div>
+
+      <a class="card" href="/blog/on-ai-space-energy/">
+        <img src="/assets/thumb-on-ai-space-energy.webp" width="712" height="96" alt="" loading="lazy" decoding="async">
+        <h3 lang="en">On AI, Space &amp; Energy</h3>
+        <p>Pourquoi je choisis de rester optimiste (en&nbsp;anglais)</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="/" hreflang="en" lang="en" onclick="localStorage.lang='en'">English</a></p>
+    <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+  </footer>
+</div>
+</body>
+</html>

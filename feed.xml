@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Yann Durandet – Blog</title>
+    <link>https://yanndurandet.me/blog/</link>
+    <atom:link href="https://yanndurandet.me/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Things I can’t stop thinking about, written down.</description>
+    <language>en</language>
+    <item>
+      <title>On AI, Space &amp; Energy</title>
+      <link>https://yanndurandet.me/blog/on-ai-space-energy/</link>
+      <guid isPermaLink="true">https://yanndurandet.me/blog/on-ai-space-energy/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:37:31 +1300</pubDate>
+      <dc:creator>Yann Durandet</dc:creator>
+      <description>Why I choose to remain optimistic about AI, space exploration and nuclear energy.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yanndurandet.me/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yanndurandet.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/"/>
+  </url>
+  <url>
+    <loc>https://yanndurandet.me/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yanndurandet.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/"/>
+  </url>
+  <url>
+    <loc>https://yanndurandet.me/blog/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yanndurandet.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/blog/"/>
+  </url>
+  <url>
+    <loc>https://yanndurandet.me/fr/blog/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yanndurandet.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yanndurandet.me/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yanndurandet.me/blog/"/>
+  </url>
+  <url>
+    <loc>https://yanndurandet.me/blog/on-ai-space-energy/</loc>
+    <lastmod>2026-12-23T18:05:20+13:00</lastmod>
+    <image:image>
+      <image:loc>https://yanndurandet.me/assets/blog-on-ai-space-energy.webp</image:loc>
+    </image:image>
+  </url>
+</urlset>
