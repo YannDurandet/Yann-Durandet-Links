@@ -11,6 +11,7 @@ Personal site: a one-page homepage plus a small blog, live at https://yanndurand
   3. Add it to `sitemap.xml` and `feed.xml`, and its no-slash redirect to `_redirects`.
   4. Images: header `assets/blog-<slug>.webp`, 1200×630. Card thumbnail `assets/thumb-<slug>.webp`, 712×96. Social image `assets/og-<slug>.png`, 1200×630.
 - `404.html` – the not-found page.
+- JSON-LD: Yann and the studio use the same `@id`s as durandet.studio (`/#yann`, `/#studio`), so search engines see one person across both sites.
 - `_headers`, `_redirects` – Cloudflare response headers and redirects. Images are cached for a day and fonts for a year: rename a file to show a change at once.
 - `robots.txt` – Cloudflare adds its managed AI-crawler rules above it on the live site.
 - `assets/` – deployed images and self-hosted IBM Plex Serif subsets (WebP / WOFF2).
